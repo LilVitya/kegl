@@ -11,12 +11,19 @@
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     margin: 0;
     background-color: var(--paper);
     color: var(--ink);
     font-family: "PT Sans", sans-serif;
     font-size: 17px;
     line-height: 1.5;
+}
+
+main {
+    flex: 1;
 }
 
 a {
@@ -151,6 +158,19 @@ p {
 
 .card p, .note p, footer p {
     margin-bottom: 0;
+}
+
+.alphabet {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.serif {
+    font-family: "PT Serif", serif;
+}
+
+.more {
+    margin: 16px 0 0;
 }
 
 .note {
