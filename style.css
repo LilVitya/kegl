@@ -1,0 +1,207 @@
+:root {
+    --paper: #f7f5ef;
+    --ink: #171717;
+    --red: #8d3026;
+    --pink: #ead5cb;
+    --sand: #ded8c8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: "PT Sans", sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+}
+
+a:hover {
+    color: var(--red);
+}
+
+.wrap {
+    width: 88%;
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 1px solid var(--sand);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+}
+
+.logo {
+    color: var(--red);
+    font-family: "PT Serif", serif;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+}
+
+nav a {
+    text-underline-offset: 4px;
+}
+
+.hero {
+    background-color: var(--pink);
+}
+
+.hero-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px 0;
+}
+
+.hero-copy {
+    width: 55%;
+}
+
+.hero-sample {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38%;
+    min-height: 275px;
+    background-color: var(--red);
+    color: var(--paper);
+    font-family: "PT Serif", serif;
+    font-size: 150px;
+    line-height: 1;
+}
+
+h1, h2, h3 {
+    margin: 0 0 12px;
+    font-family: "PT Serif", serif;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 54px;
+}
+
+h2 {
+    font-size: 31px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+p {
+    margin: 0 0 14px;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: var(--red);
+    color: white;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: var(--ink);
+    color: white;
+}
+
+.section {
+    padding: 30px 0;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 50%;
+    padding: 14px;
+    border: 1px solid var(--sand);
+    background-color: white;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 14px;
+}
+
+.card p, .note p, footer p {
+    margin-bottom: 0;
+}
+
+.note {
+    background-color: var(--sand);
+}
+
+.reading {
+    width: 70%;
+}
+
+ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+footer {
+    padding: 18px 0;
+    background-color: var(--ink);
+    color: var(--paper);
+}
+
+@media (min-width: 1200px) {
+    .wrap {
+        width: 74%;
+    }
+}
+
+@media (max-width: 680px) {
+    .top, .hero-row, .cards {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-copy, .hero-sample, .card, .reading {
+        width: 100%;
+    }
+
+    .hero-sample {
+        min-height: 145px;
+        font-size: 94px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .section {
+        padding: 24px 0;
+    }
+}

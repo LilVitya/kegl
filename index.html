@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шрифтовая студия «Кегль»</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;family=PT+Serif:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="wrap top">
+            <a class="logo" href="index.html">Кегль</a>
+            <nav aria-label="Меню">
+                <a href="index.html#samples">Образцы</a>
+                <a href="index.html#pair">Шрифтовая пара</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap hero-row">
+                <div class="hero-copy">
+                    <p>Шрифтовая студия «Кегль»</p>
+                    <h1>Буквы в наборе</h1>
+                    <p>Два шрифта и несколько примеров: книжная страница, указатель и подпись к фотографии.</p>
+                    <a class="button" href="#samples">Смотреть образцы</a>
+                </div>
+                <div class="hero-sample" aria-hidden="true">Аа</div>
+            </div>
+        </section>
+
+        <section class="wrap section" id="samples">
+            <h2>Образцы шрифтов</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="pt-serif.png" alt="Буквы Д и д, набранные шрифтом PT Serif" width="720" height="440">
+                    <h3>PT Serif</h3>
+                    <p>Шрифт с засечками. Подойдёт для книжной полосы или длинной статьи.</p>
+                </article>
+                <article class="card">
+                    <img src="pt-sans.png" alt="Буквы Ж и ж, набранные шрифтом PT Sans" width="720" height="440">
+                    <h3>PT Sans</h3>
+                    <p>Шрифт без засечек. Его можно поставить в меню, подписи или на табличке.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="note section" id="pair">
+            <article class="wrap">
+                <h2>Как они работают вместе</h2>
+                <div class="reading">
+                    <p>У PT Serif хорошо видны засечки на ножках букв. У PT Sans этих штрихов нет, поэтому подпись легко отличить от основного текста даже при одном цвете.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="wrap section">
+            <h2>Пример для журнала</h2>
+            <ul>
+                <li>Название статьи: PT Serif, 32 px.</li>
+                <li>Основной текст: PT Serif, 18 px.</li>
+                <li>Подпись к фото: PT Sans, 14 px.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <p>Кегль. Учебный проект о типографике.</p>
+        </div>
+    </footer>
+</body>
+</html>
